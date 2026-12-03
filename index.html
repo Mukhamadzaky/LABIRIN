@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="documentTitle">BrandKamu — Digital Agency</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="clouds" id="clouds" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="index.html" class="logo">brand<span>kamu</span></a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav id="menu">
+      <a href="index.html" aria-current="page" data-i18n="navHome">Go Digital</a>
+      <a href="products.html" data-i18n="navProducts">Products</a>
+      <a href="agency.html" data-i18n="navAgency">The agency</a>
+      <a href="portfolio.html" data-i18n="navPortfolio">Portfolio</a>
+    </nav>
+    <div class="actions">
+      <button class="btn" data-open-contact data-i18n="contact">CONTACT US</button>
+      <button class="flag it" data-lang="it" aria-label="Italiano"></button>
+      <button class="flag en active" data-lang="en" aria-label="English"></button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="game">
+        <canvas id="maze" tabindex="0" aria-label="3D marble maze game"></canvas>
+        <p class="status" id="status" aria-live="polite"></p>
+        <div class="controls">
+          <span data-i18n="hint">Move the mouse over the board, use arrow keys, or drag on touch screens.</span>
+          <button id="reset" data-i18n="reset">Restart</button>
+        </div>
+      </div>
+      <h1 data-i18n="title">Go Digital</h1>
+      <p class="sub" data-i18n="subtitle">A SMARTER WAY TO GROW YOUR BUSINESS</p>
+      <p class="lead" data-i18n-html="lead"></p>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> BrandKamu</footer>
+
+  <button class="chat-toggle" id="chatToggle" aria-label="Chat" aria-expanded="false">💬</button>
+  <div class="chat" id="chat" hidden>
+    <p data-i18n="chat">Hi! How can we help you?</p>
+    <button class="btn" data-open-contact data-i18n="contact">CONTACT US</button>
+  </div>
+
+  <dialog id="dialog">
+    <form id="form">
+      <h2 data-i18n="contact">CONTACT US</h2>
+      <label><span data-i18n="name">Name</span><input name="name" required></label>
+      <label>Email<input name="email" type="email" required></label>
+      <label><span data-i18n="message">Message</span><textarea name="message" rows="4" required></textarea></label>
+      <small data-i18n="mailNote">This opens your email app. Press send there to deliver the message.</small>
+      <div class="row">
+        <button type="button" id="close" data-i18n="close">Close</button>
+        <button type="submit" class="btn" data-i18n="send">Write email</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
